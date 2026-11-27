@@ -1,0 +1,110 @@
+user_id,level,evidence,signal,axis
+61560018377359,moderate,14/29 posts have a near-copy from other accounts (5 partner accounts; first in 1 of 3 shared texts) [share >= 0.34],near_duplicate,coordination
+61574195876711,moderate,16/50 posts have a near-copy from other accounts (14 partner accounts; first in 1 of 3 shared texts) [share >= 0.22],near_duplicate,coordination
+61584323251412,moderate,46/75 posts have a near-copy from other accounts (16 partner accounts; first in 1 of 4 shared texts) [share >= 0.52],near_duplicate,coordination
+61583705692879,moderate,22/26 posts have a near-copy from other accounts (1 partner accounts; first in 1 of 1 shared texts) [share >= 0.70],near_duplicate,coordination
+61579198468885,moderate,57/71 posts have a near-copy from other accounts (13 partner accounts; first in 2 of 3 shared texts) [share >= 0.72],near_duplicate,coordination
+61576802285140,moderate,36/72 posts have a near-copy from other accounts (13 partner accounts; first in 0 of 2 shared texts) [share >= 0.40],near_duplicate,coordination
+61576771233174,moderate,19/34 posts have a near-copy from other accounts (15 partner accounts; first in 2 of 3 shared texts) [share >= 0.42],near_duplicate,coordination
+61586004731389,moderate,24/27 posts have a near-copy from other accounts (13 partner accounts; first in 1 of 1 shared texts) [share >= 0.76],near_duplicate,coordination
+61586434711295,moderate,28/30 posts have a near-copy from other accounts (14 partner accounts; first in 0 of 2 shared texts) [share >= 0.83],near_duplicate,coordination
+61584868731929,moderate,38/64 posts have a near-copy from other accounts (13 partner accounts; first in 0 of 2 shared texts) [share >= 0.49],near_duplicate,coordination
+61586255042680,moderate,44/162 posts have a near-copy from other accounts (16 partner accounts; first in 0 of 6 shared texts) [share >= 0.22],near_duplicate,coordination
+61584153261762,moderate,9/11 posts have a near-copy from other accounts (2 partner accounts; first in 0 of 1 shared texts) [share >= 0.58],near_duplicate,coordination
+100039247248001,,2/3 posts have a near-copy from other accounts (4 partner accounts; first in 2 of 2 shared texts) [share >= 0.24],near_duplicate,coordination
+100087787507574,,5/32 posts have a near-copy from other accounts (14 partner accounts; first in 1 of 2 shared texts) [share >= 0.07],near_duplicate,coordination
+100094186855223,,1/3 posts have a near-copy from other accounts (3 partner accounts; first in 0 of 1 shared texts) [share >= 0.06],near_duplicate,coordination
+61560375486672,,5/32 posts have a near-copy from other accounts (14 partner accounts; first in 0 of 2 shared texts) [share >= 0.07],near_duplicate,coordination
+61556185213136,,1/10 posts have a near-copy from other accounts (2 partner accounts; first in 0 of 1 shared texts) [share >= 0.02],near_duplicate,coordination
+61578243714747,,1/1 posts have a near-copy from other accounts (2 partner accounts; first in 1 of 1 shared texts) [share >= 0.23],near_duplicate,coordination
+61584873298978,,1/5 posts have a near-copy from other accounts (1 partner accounts; first in 0 of 1 shared texts) [share >= 0.04],near_duplicate,coordination
+61585742410795,,1/1 posts have a near-copy from other accounts (13 partner accounts; first in 0 of 1 shared texts) [share >= 0.23],near_duplicate,coordination
+61585482059771,,1/5 posts have a near-copy from other accounts (13 partner accounts; first in 0 of 1 shared texts) [share >= 0.04],near_duplicate,coordination
+61585006970215,,2/3 posts have a near-copy from other accounts (14 partner accounts; first in 0 of 2 shared texts) [share >= 0.24],near_duplicate,coordination
+61587845253515,,1/53 posts have a near-copy from other accounts (1 partner accounts; first in 0 of 1 shared texts) [share >= 0.00],near_duplicate,coordination
+61586255042680,strong,"near-copies within 1h of Saqi Jan 804 Reaction beyond chance (7 posts, 3 episodes on 3 days, q=0.033)",temporal_sync,coordination
+61576802285140,strong,"near-copies within 1h of Viral Army 01 beyond chance (7 posts, 3 episodes on 3 days, q=0.033)",temporal_sync,coordination
+61584323251412,strong,"near-copies within 1h of Redline Reels beyond chance (12 posts, 2 episodes on 2 days, q=0.033)",temporal_sync,coordination
+61586434711295,strong,"near-copies within 1h of loveypenny beyond chance (12 posts, 2 episodes on 2 days, q=0.033)",temporal_sync,coordination
+61586004731389,weak,"near-copies within 1h of loveypenny beyond chance (12 posts, 1 episodes on 1 days, q=0.033)",temporal_sync,coordination
+61574195876711,weak,"near-copies within 1h of loveypenny beyond chance (5 posts, 1 episodes on 1 days, q=0.044)",temporal_sync,coordination
+61560018377359,moderate,"shares rare artefacts with 4 accounts; strongest link to loveypenny (exact_text, hashtag, hashtag_seq); stable sub-group #0",fingerprint_network,coordination
+61584323251412,moderate,"shares rare artefacts with 6 accounts; strongest link to Fatima Ali Iran (exact_text, hashtag, hashtag_seq); stable sub-group #2",fingerprint_network,coordination
+61579198468885,moderate,"shares rare artefacts with 2 accounts; strongest link to Viral Army 01 (exact_text, hashtag, hashtag_seq); stable sub-group #1",fingerprint_network,coordination
+61586255042680,moderate,"shares rare artefacts with 5 accounts; strongest link to 𝐓𝐡𝐞 𝐇𝐮𝐦𝐚𝐧 (exact_text, hashtag, hashtag_seq); stable sub-group #1",fingerprint_network,coordination
+61583705692879,moderate,"shares rare artefacts with 1 accounts; strongest link to Manzoor Ahmed (exact_text, hashtag, hashtag_seq); stable sub-group #3",fingerprint_network,coordination
+61584873298978,moderate,"shares rare artefacts with 1 accounts; strongest link to lran (exact_text, hashtag, hashtag_seq); stable sub-group #3",fingerprint_network,coordination
+61576771233174,moderate,"shares rare artefacts with 2 accounts; strongest link to Viral Army 01 (exact_text, hashtag, hashtag_seq); stable sub-group #1",fingerprint_network,coordination
+100087787507574,moderate,"shares rare artefacts with 1 accounts; strongest link to Fatima Ali Iran (exact_text, hashtag, hashtag_seq); stable sub-group #0",fingerprint_network,coordination
+61587845253515,moderate,"shares rare artefacts with 1 accounts; strongest link to loveypenny (hashtag, hashtag_seq); stable sub-group #2",fingerprint_network,coordination
+61576802285140,moderate,"shares rare artefacts with 1 accounts; strongest link to loveypenny (hashtag, hashtag_seq); stable sub-group #2",fingerprint_network,coordination
+61560375486672,moderate,"shares rare artefacts with 2 accounts; strongest link to Aabrar Khan (exact_text, hashtag_seq); stable sub-group #0",fingerprint_network,coordination
+61583577205853,moderate,"shares rare artefacts with 2 accounts; strongest link to Pᴀʀɪsᴀ Fᴀʟᴄᴏɴ (hashtag, hashtag_seq); stable sub-group #2",fingerprint_network,coordination
+61556185213136,moderate,"shares rare artefacts with 2 accounts; strongest link to Fatima Ali Iran (exact_text, hashtag_seq); stable sub-group #0",fingerprint_network,coordination
+61583585522130,moderate,"shares rare artefacts with 3 accounts; strongest link to Eshal Zehrafatima (hashtag, hashtag_seq); stable sub-group #2",fingerprint_network,coordination
+61585006970215,weak,"shares rare artefacts with 2 accounts; strongest link to Viral Army 01 (exact_text, hashtag_seq); stable sub-group #1",fingerprint_network,coordination
+100039247248001,weak,"shares rare artefacts with 3 accounts; strongest link to Sara Ali Irani (exact_text, hashtag_seq); stable sub-group #0",fingerprint_network,coordination
+61578243714747,weak,"shares rare artefacts with 2 accounts; strongest link to Dananmore (exact_text, hashtag_seq); stable sub-group #1",fingerprint_network,coordination
+61586004731389,weak,"ID gap to content partner Viral Army 01 is 10^8.4, smaller than 96% of all same-series gaps in the sample",id_proximity,coordination
+61576771233174,weak,"ID gap to content partner Saqi Jan 804 Reaction is 10^7.5, smaller than 99% of all same-series gaps in the sample",id_proximity,coordination
+61586434711295,weak,"ID gap to content partner Viral Army 01 is 10^8.3, smaller than 97% of all same-series gaps in the sample",id_proximity,coordination
+61585006970215,weak,"ID gap to content partner Zahra Kashmir is 10^8.1, smaller than 98% of all same-series gaps in the sample",id_proximity,coordination
+61576802285140,weak,"ID gap to content partner Pakistan Cricket  Sarcasm is 10^7.5, smaller than 99% of all same-series gaps in the sample",id_proximity,coordination
+61585742410795,weak,"ID gap to content partner Babar Ali is 10^8.4, smaller than 96% of all same-series gaps in the sample",id_proximity,coordination
+61586255042680,weak,"ID gap to content partner Redline Reels is 10^8.3, smaller than 97% of all same-series gaps in the sample",id_proximity,coordination
+61584868731929,weak,"ID gap to content partner Dananmore is 10^8.1, smaller than 98% of all same-series gaps in the sample",id_proximity,coordination
+61585482059771,weak,"ID gap to content partner ViralAi is 10^8.4, smaller than 96% of all same-series gaps in the sample",id_proximity,coordination
+61584323251412,weak,"ID gap to content partner Zahra Kashmir is 10^8.7, smaller than 93% of all same-series gaps in the sample",id_proximity,coordination
+61578243714747,,"ID gap to content partner Dananmore is 10^9.8, smaller than 42% of all same-series gaps in the sample",id_proximity,coordination
+61579198468885,,"ID gap to content partner Saqi Jan 804 Reaction is 10^9.4, smaller than 70% of all same-series gaps in the sample",id_proximity,coordination
+61556185213136,,"ID gap to content partner Fatima Ali Iran is 10^9.6, smaller than 57% of all same-series gaps in the sample",id_proximity,coordination
+61584153261762,,"ID gap to content partner Viral Army 01 is 10^9.3, smaller than 72% of all same-series gaps in the sample",id_proximity,coordination
+61587845253515,,"ID gap to content partner loveypenny is 10^9.5, smaller than 59% of all same-series gaps in the sample",id_proximity,coordination
+61574195876711,,"ID gap to content partner Pakistan Cricket  Sarcasm is 10^9.4, smaller than 68% of all same-series gaps in the sample",id_proximity,coordination
+61560018377359,,"ID gap to content partner Hujjatul Islam Sharif is 10^9.6, smaller than 57% of all same-series gaps in the sample",id_proximity,coordination
+61583705692879,,"ID gap to content partner Manzoor Ahmed is 10^9.1, smaller than 85% of all same-series gaps in the sample",id_proximity,coordination
+61560375486672,,"ID gap to content partner Iran Iran is 10^10.1, smaller than 21% of all same-series gaps in the sample",id_proximity,coordination
+61584873298978,,"ID gap to content partner lran is 10^9.1, smaller than 85% of all same-series gaps in the sample",id_proximity,coordination
+100087787507574,moderate,24/32 posts use look-alike spellings: freelran [share >= 0.61],homoglyph,authenticity
+61560375486672,moderate,"25/32 posts use look-alike spellings: freelran, standwithlran [share >= 0.65]",homoglyph,authenticity
+61583577205853,moderate,11/31 posts use look-alike spellings: freelran [share >= 0.23],homoglyph,authenticity
+61579198468885,moderate,37/71 posts use look-alike spellings: freelran [share >= 0.42],homoglyph,authenticity
+61576802285140,moderate,"21/72 posts use look-alike spellings: freelran, standwithlran [share >= 0.21]",homoglyph,authenticity
+61584868731929,moderate,40/64 posts use look-alike spellings: freelran [share >= 0.52],homoglyph,authenticity
+61584323251412,moderate,49/75 posts use look-alike spellings: freelran [share >= 0.56],homoglyph,authenticity
+61583705692879,moderate,24/26 posts use look-alike spellings: freelran; account name 'lran' is a look-alike spelling [share >= 0.80],homoglyph,authenticity
+61583585522130,moderate,25/33 posts use look-alike spellings: freelran [share >= 0.62],homoglyph,authenticity
+61576771233174,,6/34 posts use look-alike spellings: freelran [share >= 0.09],homoglyph,authenticity
+100094186855223,,"1/3 posts use look-alike spellings: lran, lranjets, lranwar [share >= 0.06]",homoglyph,authenticity
+61560018377359,,8/29 posts use look-alike spellings: freelran [share >= 0.16],homoglyph,authenticity
+61574195876711,,"10/50 posts use look-alike spellings: freelran, standwithlran [share >= 0.12]",homoglyph,authenticity
+61584873298978,,2/5 posts use look-alike spellings: freelran [share >= 0.13],homoglyph,authenticity
+61585006970215,,1/3 posts use look-alike spellings: freelran [share >= 0.06],homoglyph,authenticity
+61585482059771,,2/5 posts use look-alike spellings: freelran [share >= 0.13],homoglyph,authenticity
+61586255042680,,14/162 posts use look-alike spellings: freelran [share >= 0.06],homoglyph,authenticity
+61586255042680,moderate,35/162 posts at second :00 (chance 2.7); 29/52 gaps of 1h+ are whole hours; q=3.57e-67,scheduled_posting,authenticity
+61583577205853,,3/31 posts at second :00 (chance 0.5); 0/24 gaps of 1h+ are whole hours; q=0.558,scheduled_posting,authenticity
+61583585522130,moderate,"22/33 posts in 2 bursts (<= 60s apart, longest 15 posts) [share >= 0.52]",burst_posting,authenticity
+61586255042680,moderate,"97/162 posts in 3 bursts (<= 60s apart, longest 38 posts) [share >= 0.53]",burst_posting,authenticity
+61584323251412,,"11/75 posts in 2 bursts (<= 60s apart, longest 6 posts) [share >= 0.09]",burst_posting,authenticity
+61586255042680,moderate,40/162 posts repeat an earlier hashtag set in a different order [share >= 0.19],hashtag_shuffle,authenticity
+61584323251412,,1/75 posts repeat an earlier hashtag set in a different order [share >= 0.00],hashtag_shuffle,authenticity
+61585482059771,,1/5 posts repeat an earlier hashtag set in a different order [share >= 0.04],hashtag_shuffle,authenticity
+61586361363940,,1/19 posts repeat an earlier hashtag set in a different order [share >= 0.01],hashtag_shuffle,authenticity
+61586434711295,,1/30 posts repeat an earlier hashtag set in a different order [share >= 0.01],hashtag_shuffle,authenticity
+61587845253515,,1/53 posts repeat an earlier hashtag set in a different order [share >= 0.00],hashtag_shuffle,authenticity
+61586255042680,weak,71% of active days span 18h+ under the least favourable day boundary (+0h; up to 100% under others; 8 days) [share >= 0.46],long_active_days,authenticity
+100087787507574,,0% of active days span 18h+ under the least favourable day boundary (+0h; up to 50% under others; 8 days) [share >= 0.00],long_active_days,authenticity
+100002648296428,,19% of active days span 18h+ under the least favourable day boundary (+0h; up to 53% under others; 18 days) [share >= 0.06],long_active_days,authenticity
+61560018377359,,0% of active days span 18h+ under the least favourable day boundary (+0h; up to 80% under others; 6 days) [share >= 0.00],long_active_days,authenticity
+61573018645956,,0% of active days span 18h+ under the least favourable day boundary (+1h; up to 80% under others; 7 days) [share >= 0.00],long_active_days,authenticity
+61574195876711,,0% of active days span 18h+ under the least favourable day boundary (+0h; up to 80% under others; 7 days) [share >= 0.00],long_active_days,authenticity
+100088772400808,,0% of active days span 18h+ under the least favourable day boundary (+0h; up to 86% under others; 7 days) [share >= 0.00],long_active_days,authenticity
+61576771233174,,0% of active days span 18h+ under the least favourable day boundary (+0h; up to 40% under others; 5 days) [share >= 0.00],long_active_days,authenticity
+61576802285140,,10% of active days span 18h+ under the least favourable day boundary (+9h; up to 67% under others; 10 days) [share >= 0.02],long_active_days,authenticity
+61581583675895,,0% of active days span 18h+ under the least favourable day boundary (+7h; up to 71% under others; 8 days) [share >= 0.00],long_active_days,authenticity
+61579198468885,,0% of active days span 18h+ under the least favourable day boundary (+3h; up to 55% under others; 15 days) [share >= 0.00],long_active_days,authenticity
+61584323251412,,0% of active days span 18h+ under the least favourable day boundary (+3h; up to 40% under others; 6 days) [share >= 0.00],long_active_days,authenticity
+61584868731929,,10% of active days span 18h+ under the least favourable day boundary (+10h; up to 60% under others; 10 days) [share >= 0.02],long_active_days,authenticity
+61586004731389,,0% of active days span 18h+ under the least favourable day boundary (+0h; up to 20% under others; 6 days) [share >= 0.00],long_active_days,authenticity
+61587845253515,,0% of active days span 18h+ under the least favourable day boundary (+0h; up to 25% under others; 8 days) [share >= 0.00],long_active_days,authenticity

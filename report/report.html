@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Coordinated activity around Iran on Facebook, January–March 2026</title>
+<style>
+  @page { size: A4; margin: 14mm 15mm 13mm 15mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Inter", "DejaVu Sans", sans-serif; font-size: 11pt; line-height: 1.32;
+         color: #191919; margin: 0; }
+  h1 { font-size: 15pt; margin: 0 0 1mm; line-height: 1.2; }
+  .sub { color: #666; font-size: 9pt; margin-bottom: 3mm; }
+  h2 { font-size: 11.5pt; margin: 3mm 0 1.1mm; color: #191919; break-after: avoid; }
+  figure, table, .box { break-inside: avoid; }
+  p { margin: 0 0 1.6mm; }
+  ul { margin: 0 0 1.6mm; padding-left: 4.5mm; }
+  li { margin-bottom: 0.7mm; }
+  .box { background: #f4f6f9; border-left: 3px solid #257de0; padding: 2mm 3mm; margin-bottom: 2mm; }
+  .box ul { margin: 0; }
+  figure { margin: 1.5mm 0 2mm; }
+  figure img { width: 100%; display: block; }
+  figcaption { font-size: 8.5pt; color: #666; margin-top: 0.5mm; }
+  table { border-collapse: collapse; width: 100%; font-size: 9pt; margin: 1mm 0 2mm; }
+  th, td { border-bottom: 1px solid #e0e0e0; padding: 0.9mm 1.5mm; text-align: left; vertical-align: top; }
+  th { color: #666; font-weight: 600; }
+  .neg { color: #b3261e; font-weight: 600; }
+  .note { font-size: 9pt; color: #444; }
+  .two { display: flex; gap: 4mm; }
+  .two > * { flex: 1; }
+</style>
+</head>
+<body>
+
+<h1>Coordinated activity around Iran on Facebook, January–March 2026</h1>
+<div class="sub">1,132 posts from 38 accounts, 17 Jan – 21 Mar 2026 · code, notebook and account table:
+repository root, <code>notebooks/analysis.ipynb</code>, <code>outputs/suspicious_accounts.csv</code></div>
+
+<div class="box"><ul>
+  <li><b>A shared source of text links 23 accounts; 19 show coordination</b> (11 high, 8 medium).
+    They post one protest-solidarity template with the same rare artefacts, including the look-alike
+    hashtag <code>#Freelran</code> (Latin “l” for “I”) used by 17 accounts to evade keyword moderation.</li>
+  <li><b>Timing is coordinated only weakly.</b> Near-copies within 10 minutes exceed a permutation
+    null (35 vs 19 expected, q = 0.015), but only two account pairs repeat on separate days.</li>
+  <li><b>The flagged accounts dominate the sample’s reach:</b> 29% of accounts, 55% of posts, 83% of
+    engagement — though two accounts alone hold 48% of all engagement.</li>
+  <li><b>The best-supported explanation is a commercial engagement operation, not a political one</b>
+    (moderate confidence): the protest slogan is fused with pro-army content in the same posts, accounts
+    ask for money and later rebrand to unrelated topics. Who runs them is not assessed.</li>
+</ul></div>
+
+<h2>1. Approach</h2>
+<p>Ten tested detectors sit on two axes, because coordinated inauthentic behaviour needs both:
+<b>coordination</b> (text reuse, synchronised posting, stable-delay relays, shared rare artefacts,
+account-ID proximity) and <b>authenticity</b> (look-alike spellings, scheduler timestamps, bursts,
+reshuffled hashtags, round-the-clock activity). Timing is tested against a null that shuffles timestamps
+<i>within</i> each account, keeping schedules and breaking only the text–time link, with
+Benjamini–Hochberg correction. An account is <b>high</b> with a strong coordination signal or moderate
+evidence on both axes, <b>medium</b> with moderate evidence on one. Rules, not a weighted score, keep every
+flag traceable.</p>
+
+<h2>2. Evidence of coordination</h2>
+<p><b>Strong.</b> The template “People of Iran raise their voices for freedom, justice, and human
+rights” appears in 224 near-identical posts from 15 accounts, plus sub-variants. The set of accounts
+sharing copies is identical at similarity thresholds 0.85–0.95. Variants differ in idiosyncratic ways
+(an emoji prefix, “raises … right.”, a fixed hashtag order) that recur within small groups: a network
+of such rare artefacts splits the accounts into four sub-groups that Louvain reproduces in ≥ 80% of 100
+runs (Fig. 1). Copying a popular slogan is common; sharing the same <i>rare</i> variant is not.</p>
+<p><b>Moderate.</b> Synchronised posting beyond chance repeats only for Viral Army 01 with Saqi Jan 804
+Reaction (3 days) and Redline Reels with loveypenny (2 days); three further pairs are single episodes,
+which count as coincidence. One account, Viral Army 01, is clearly automated: posts on a fixed clock grid
+(22% at second :00 vs 1.7% by chance; gaps of exactly 3 or 6 hours), bursts every 30–40 s with the
+same hashtags reshuffled, and TikTok cross-posting placeholders.</p>
+<p><b>Weak or absent.</b> No stable-delay relays; content-linked accounts are not closer in ID than random
+pairs (p = 0.38), as almost the whole sample is recent.</p>
+<p class="note"><b>Robustness.</b> 16 of the 19 flagged accounts stay flagged under all 13 variants of the
+scoring rules (α, share thresholds, minimum posts, credible level, episode count, network threshold);
+the other three under 12 of 13. Every flag was reviewed by hand (case cards in the notebook).</p>
+
+<figure>
+  <img src="../outputs/figures/fingerprint_network.png" style="width:74%; margin:0 auto;">
+  <figcaption><b>Fig. 1.</b> Accounts linked by at least two kinds of rare shared artefact (exact text,
+  hashtag sequence, rare hashtag); edge width = rarity-weighted strength, node size = posts.</figcaption>
+</figure>
+
+<h2>3. Narratives</h2>
+<p>Each of 506 distinct text units was labelled with one of eight narratives by Claude (an LLM), blind
+to account names and scores, following a written codebook. An analyst labelled 50 random units
+independently: agreement 84%, Cohen’s κ = 0.80 (95% CI 0.68–0.92); all eight disagreements were on
+near-empty texts, none on the protest/military distinction.</p>
+<figure>
+  <img src="../outputs/figures/narratives_by_group.png" style="width:92%; margin:0 auto;">
+  <figcaption><b>Fig. 2.</b> Narrative mix by account group (share of posts).</figcaption>
+</figure>
+<p>Two thirds of high-group posts carry the protest slogan; one in ten <b>fuses it with pro-army or war
+content in the same post</b> (“Israel wait for big surprises … People of Iran raise their voices”,
+slogan plus <code>#iranarmy #militarywomen</code>). Unflagged accounts mostly post military glorification.
+Requests for Facebook Stars, donations to a crypto wallet “for the people of Iran”, YouTube subscriptions
+and channel links come from flagged accounts.</p>
+
+<h2>4. Scale and impact</h2>
+<figure>
+  <img src="../outputs/figures/timeline.png" style="width:86%; margin:0 auto;">
+  <figcaption><b>Fig. 3.</b> Posts per day by group (data from 17 Jan; February onwards shown).</figcaption>
+</figure>
+<p>The template first appears on 17 January, after the December–January protests had been crushed, and
+peaks during the war that began on 28 February, when attention to Iran was highest but protests were not
+the news. 93 of the 94 pre-war posts are from flagged accounts. A typical high account earns far more
+engagement per post than an unflagged one (median 7,021 vs 23; Mann–Whitney p = 0.002), but the mean ratio
+(3.2×, 95% interval 1.0–22 from a bootstrap over accounts) depends on two accounts. Reaction mix and
+comments per reaction match the rest of the sample: no aggregate sign of bought likes, though who reacted
+cannot be seen. On the Breakout Scale this is Category 1–2: Facebook plus traces of TikTok cross-posting.</p>
+
+<h2>5. Who is behind it: competing explanations</h2>
+<p>A manual check on 27 Nov 2026 found all reachable accounts to be personal profiles, so Page
+Transparency data is unavailable. Of 19 flagged accounts 4 are gone and 5 of the reachable 15 were
+renamed — one now sells TikTok-automation and PayPal services from Pakistan, one became an AI-fruit-video
+brand. Unflagged accounts rebrand too (differences not significant): the sample looks like a Reels
+monetisation ecosystem in which the flagged accounts stand out by coordination.</p>
+<table>
+  <tr><th>Evidence</th><th>State operation</th><th>Commercial farm</th><th>Genuine activists</th><th>Organic copying</th></tr>
+  <tr><td>Rare artefacts shared in stable sub-groups</td><td>fits</td><td>fits</td><td>fits</td><td class="neg">against</td></tr>
+  <tr><td>Homoglyphs to evade moderation</td><td>fits</td><td>fits</td><td class="neg">against</td><td class="neg">against</td></tr>
+  <tr><td>Protest slogan fused with pro-army content</td><td class="neg">against</td><td>fits</td><td class="neg">against</td><td>–</td></tr>
+  <tr><td>Peak during the war, not the protests</td><td>–</td><td>fits</td><td class="neg">against</td><td>–</td></tr>
+  <tr><td>Money requests, paid-promotion bios, later rebrands</td><td>–</td><td>fits</td><td class="neg">against</td><td>–</td></tr>
+</table>
+<p>Only the commercial explanation has no evidence against it; a commercial operator executing a paid
+political brief cannot be excluded. Confidence: <b>high</b> that a shared text source links the accounts
+and that Viral Army 01 is automated; <b>moderate</b> on the extent of timing coordination and on the
+commercial motive; operator identity <b>not assessed</b>. The behaviour is <i>consistent with</i>
+coordinated inauthentic behaviour; the data cannot show that identities are fake, which Meta’s definition
+requires.</p>
+
+<h2>6. Alternative explanations and limitations</h2>
+<ul>
+  <li><b>Reaction to news</b> explains the March surge in every group, not the pre-war activity or the shared rare variants.</li>
+  <li><b>Activists circulating a template</b> would not misspell “Iran” to dodge moderation or mix the slogan with praise for the army.</li>
+  <li><b>Schedulers</b> are legitimate tools; automation is evidence only together with the other signals.</li>
+  <li><b>Limits:</b> a topic-collected sample (shares are of the sample, not the platform); captions only,
+    while 94% of posts are Reels, so reused videos are missed; unknown time zone; permutation tests cannot fire
+    for single-text accounts; no ground truth, so the assessment is evidence-weighted judgement.</li>
+</ul>
+
+</body>
+</html>
